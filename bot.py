@@ -11,7 +11,7 @@ from aiogram.utils.keyboard import InlineKeyboardBuilder
 from apscheduler.schedulers.asyncio import AsyncIOScheduler
 
 # ================= НАСТРОЙКИ =================
-BOT_TOKEN = "9234735397:AAEBbQ0iFW5RC3610CmhCO-d31WA-5GDLB8"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 BATYR_ID = 5551870839   # Твой Telegram ID
 UMIDA_ID = 5907640143   # Telegram ID Умиды
